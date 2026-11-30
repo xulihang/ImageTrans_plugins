@@ -27,7 +27,7 @@ Windows package: <https://github.com/xulihang/ImageTrans_plugins/releases/downlo
 
 ### ONNX Version
 
-The software has the ONNX version of PaddleOCR built in.
+The software has the ONNX version of PaddleOCR (rapid) built in.
 
 The only difference now is that the v2 PaddleOCR runs fast, which can be used to detect subtitles.
 
