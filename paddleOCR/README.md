@@ -25,3 +25,12 @@ You can use PaddleOCR v3 for a better recognition rate. But its speed is slower.
 
 Windows package: <https://github.com/xulihang/ImageTrans_plugins/releases/download/plugins/PaddleOCRv3.zip>
 
+### ONNX Version
+
+The software has the ONNX version of PaddleOCR built in.
+
+The only difference now is that the v2 PaddleOCR runs fast, which can be used to detect subtitles.
+
+
+
+
